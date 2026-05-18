@@ -8,4 +8,5 @@ Structured narrative development (characters, themes, scenes)
 Integration with modern LLMs through OpenRouter and other APIs
 The goal is to create a focused writing tool designed specifically for fiction authors.
 Status: early prototype / research stage.
+Planned architecture: AWS serverless infrastructure.
 Author: Diego Rengifo
